@@ -1,0 +1,14 @@
+{
+    "caff_CL2user": 0.9787798408488063,
+    "caff_CL2nonuser": 0.9602122015915119,
+    "choc_CL2nonuser": 0.9814323607427056,
+    "ecstasy_CL2nonuser": 0.7400530503978779,
+    "lsd_CL2user": 0.8381962864721485,
+    "alcohol_CL2user": 0.9602122015915119,
+    "benzos_CL2user": 0.726790450928382,
+    "alcohol_CL2nonuser": 0.9204244031830239,
+    "cannabis_CL2nonuser": 0.8116710875331565,
+    "cannabis_CL2user": 0.7984084880636605,
+    "coke_CL2user": 0.7347480106100795,
+    "ecstasy_CL2user": 0.8037135278514589
+}
